@@ -15,15 +15,15 @@ const Slider = () => {
       id: 1,
       imageDesktop: slide1,
       imageMobile: mobileslide1,
-      textDesktop: '492 Loading arms for rail cars were supplied to </br> HCPL BAHADURGAH Terminal in 2007',
-      textMobile: '492 Loading arms for rail cars </br>were supplied to HCPL BAHADURGAH </br>Terminal in 2007'
+      textDesktop: '492 Loading arms for rail cars were supplied to </br> HPCL BAHADURGAH Terminal in 2007',
+      textMobile: '492 Loading arms for rail cars </br>were supplied to HPCL BAHADURGAH </br>Terminal in 2007'
     },
     {
       id: 2,
       imageDesktop: slide2,
       imageMobile: mobileslide2,
-      textDesktop: '357 Loading arms for Rail cars were supplied to </br> HCPL MAHUL Terminal in 2009',
-      textMobile: '357 Loading arms for Rail cars </br>were supplied to HCPL MAHUL </br> Terminal in 2009'
+      textDesktop: '357 Loading arms for Rail cars were supplied to </br> HPCL MAHUL Terminal in 2009',
+      textMobile: '357 Loading arms for Rail cars </br>were supplied to HPCL MAHUL </br> Terminal in 2009'
     },
   ];
 
