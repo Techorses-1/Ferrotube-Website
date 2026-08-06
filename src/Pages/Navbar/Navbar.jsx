@@ -14,7 +14,7 @@ const DEFAULT_MENU = [
 
 // Product pages
 const PRODUCT_PAGES = [
-  { title: "Pipe Fittings", link: "/products/pipe-fitting" },
+  { title: "Pipe Fitting", link: "/products/pipe-fitting" },
   { title: "Floating Roof Drains", link: "/products/floating-roof-drains" },
   { title: "Top Loading Arms", link: "/products/top-loading-arms" },
   { title: "Bottom Loading Arms", link: "/products/bottom-loading-arms" },
