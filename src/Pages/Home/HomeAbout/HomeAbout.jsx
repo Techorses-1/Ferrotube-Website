@@ -80,7 +80,7 @@ const HomeAbout = () => {
                   operation, lighter in weight, long maintenance free life and maneuverability.
                 </p>
                 <p className="closing-text">
-                  At Ferro Tube, we always aim to provide quality products at a reasonable price and in
+                  At FerroTube, we always aim to provide quality products at a reasonable price and in
                   minimum delivery period.
                 </p>
               </div>
