@@ -14,10 +14,10 @@ const DEFAULT_MENU = [
 
 // Product pages
 const PRODUCT_PAGES = [
-  { title: "Pipe Fitting", link: "/products/pipe-fitting" },
+  { title: "Pipe Fittings", link: "/products/pipe-fitting" },
   { title: "Floating Roof Drains", link: "/products/floating-roof-drains" },
   { title: "Top Loading Arms", link: "/products/top-loading-arms" },
-  { title: "Bottom Loading Arms", link: "/products/bottom-loading-arms" },
+  { title: "Bottom Loading Arm", link: "/products/bottom-loading-arms" },
   { title: "LPG Loading Arms", link: "/products/lpg-loading-arms" },
   { title: "Swivel Joints", link: "/products/swivel-joints" },
   { title: "Accessories", link: "/products/accessories" },
