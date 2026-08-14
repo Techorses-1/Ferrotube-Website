@@ -55,7 +55,7 @@ const HomeAbout = () => {
           <div className="about-content" ref={contentRef}>
             <div className="content-wrapper">
               <h2 className="welcome-heading">
-                Welcome to <span className="highlight">Ferro Tube</span>
+                Welcome to <span className="highlight">FerroTube</span>
               </h2>
               <div className="description">
                 <p>
