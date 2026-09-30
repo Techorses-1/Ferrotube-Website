@@ -51,7 +51,7 @@ const About = () => {
             Established in 1989 by two experienced Technocrats with an aim to provide premium quality stainless steel, alloy steel,
             carbon steel and low temperature carbon steel Pipe Fittings for the domestic process industries. The company grown
             rapidly and within a couple of years, its products were well recognized virtually by all domestic Refineries,
-            Petrochemicals, Fertilizers, Power, Gas and Chemical industries
+            Petrochemicals, Fertilizers, Power, Gas and Chemical industries.
           </p>
           <p>
             In conjunction with customers requirements, field research and in-house R & D, the company subsequently added
